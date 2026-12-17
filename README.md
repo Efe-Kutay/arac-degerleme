@@ -1,0 +1,1 @@
+# Yapay Zeka Destekli Araç Değerleme ve Bakım Takip Platformu
