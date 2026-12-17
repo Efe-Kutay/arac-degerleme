@@ -1,0 +1,40 @@
+{
+  "secilen_model": "Random Forest",
+  "sonuclar": {
+    "Coklu Dogrusal Regresyon": {
+      "R2": 0.9042,
+      "MAE_TL": 84386,
+      "MAPE_yuzde": 11.2
+    },
+    "Karar Agaci": {
+      "R2": 0.9204,
+      "MAE_TL": 97232,
+      "MAPE_yuzde": 13.65
+    },
+    "Random Forest": {
+      "R2": 0.9493,
+      "MAE_TL": 74283,
+      "MAPE_yuzde": 10.68
+    }
+  },
+  "kategorik_sutunlar": [
+    "marka",
+    "seri",
+    "model",
+    "vites_tipi",
+    "yakit_tipi",
+    "kasa_tipi",
+    "renk",
+    "kimden"
+  ],
+  "sayisal_sutunlar": [
+    "yas",
+    "kilometre",
+    "motor_hacmi",
+    "motor_gucu",
+    "degisen_sayisi",
+    "boyali_sayisi",
+    "hasar_bilgisi_var"
+  ],
+  "veri": "arabam.com ilanları, Haziran 2025 (Kaggle)"
+}
