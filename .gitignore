@@ -4,3 +4,4 @@ __pycache__/
 .env
 ml/data/raw/
 *.joblib
+ml/data/processed/
